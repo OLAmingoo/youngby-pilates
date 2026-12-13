@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://olamingoo.github.io/youngby-pilates/sitemap.xml
+Sitemap: https://youngbypilates.com/sitemap.xml
