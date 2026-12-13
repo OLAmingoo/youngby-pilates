@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>영바이필라테스 | 순천 조례동 체형교정 스튜디오</title>
+  <title>YOUNGBY PILATES · 영바이필라테스</title>
   <meta name="description" content="순천 조례동 트리마제 1단지 영바이필라테스. 모티피지오 3D 체형분석 기반 1:1 개인·2:1 듀엣·3:1 소그룹·산전산후·키즈 체형교정 전문 스튜디오." />
   <script type="application/ld+json">
   {
@@ -12,7 +12,7 @@
     "name": "영바이필라테스",
     "description": "순천 조례동 모티피지오 3D 체형분석 기반 체형교정·재활 필라테스 스튜디오",
     "telephone": "+82-10-2661-8740",
-    "url": "https://blog.naver.com/youngbypilates",
+    "url": "https://olamingoo.github.io/youngby-pilates/",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "왕조로 55, 트리마제순천1단지 129동 B3층 136호",
@@ -25,18 +25,13 @@
   </script>
   <style>
     :root {
-      --bg: #FAF7F2;
-      --surface: #FFFFFF;
-      --surface-warm: #F2EBE0;
-      --ink: #1F1C18;
-      --ink-muted: #665E54;
-      --line: #E5DDD0;
-      --accent: #38513E;
-      --accent-dark: #283B2C;
-      --accent-soft: #E9EFEA;
-      --gold: #A97B50;
-      --shadow: 0 14px 36px rgba(31, 28, 24, 0.08);
-      --radius: 18px;
+      --bg: #FFFFFF;
+      --bg-soft: #F7F5F0;
+      --ink: #1A1816;
+      --ink-sub: #6E685F;
+      --line: #E6E1D8;
+      --gold: #9A7B56;
+      --dark: #1A1816;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -45,99 +40,95 @@
       font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg);
       color: var(--ink);
-      line-height: 1.65;
-      padding-bottom: calc(84px + env(safe-area-inset-bottom));
+      line-height: 1.7;
       -webkit-font-smoothing: antialiased;
+      padding-bottom: env(safe-area-inset-bottom);
     }
+    a { color: inherit; text-decoration: none; }
 
-    /* 상단 헤더 */
+    /* 슬림 에디토리얼 헤더 */
     header {
       position: fixed;
       top: 0;
       left: 0;
       right: 0;
       z-index: 50;
-      transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-      background: linear-gradient(180deg, rgba(20, 17, 14, 0.55) 0%, rgba(20, 17, 14, 0) 100%);
+      transition: background 0.3s ease, border-color 0.3s ease;
+      background: linear-gradient(180deg, rgba(18, 16, 14, 0.52) 0%, rgba(18, 16, 14, 0) 100%);
     }
     header.scrolled {
-      background: rgba(250, 247, 242, 0.94);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line);
-      box-shadow: 0 4px 20px rgba(0,0,0,0.04);
     }
     .nav-inner {
-      max-width: 1140px;
+      max-width: 1200px;
       margin: 0 auto;
-      padding: 14px 20px;
+      padding: 16px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
     }
     .brand {
-      text-decoration: none;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
       color: #fff;
-      transition: color 0.25s ease;
+      transition: color 0.3s ease;
     }
     header.scrolled .brand { color: var(--ink); }
-    .brand strong {
-      display: block;
-      font-family: 'Hahmlet', serif;
+    .brand-en {
+      font-family: 'Bodoni Moda', serif;
       font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.2;
+      letter-spacing: 0.14em;
+      font-weight: 500;
     }
-    .brand span {
-      display: block;
-      font-size: 9.5px;
-      letter-spacing: 0.2em;
-      opacity: 0.85;
-      font-weight: 600;
+    .brand-ko {
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      opacity: 0.78;
     }
     .nav-links {
       display: none;
-      gap: 26px;
-      font-size: 14px;
-      font-weight: 500;
-    }
-    .nav-links a {
+      gap: 32px;
+      font-size: 12.5px;
+      letter-spacing: 0.1em;
       color: rgba(255,255,255,0.88);
-      text-decoration: none;
     }
-    header.scrolled .nav-links a { color: var(--ink-muted); }
-    header.scrolled .nav-links a:hover { color: var(--accent); }
+    header.scrolled .nav-links { color: var(--ink-sub); }
+    header.scrolled .nav-links a:hover { color: var(--ink); }
     .nav-cta {
-      background: rgba(255,255,255,0.18);
-      border: 1px solid rgba(255,255,255,0.5);
+      font-size: 12px;
+      letter-spacing: 0.08em;
       color: #fff;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-      padding: 8px 16px;
-      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.62);
+      padding: 7px 16px;
+      transition: all 0.25s ease;
       white-space: nowrap;
-      backdrop-filter: blur(6px);
     }
     header.scrolled .nav-cta {
-      background: var(--accent);
-      border-color: var(--accent);
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+    header.scrolled .nav-cta:hover {
+      background: var(--ink);
       color: #fff;
     }
 
-    /* 1. 풀스크린 히어로 (필라테스 린 감성) */
+    /* 1. 풀스크린 비디오 히어로 */
     .hero {
       position: relative;
-      min-height: 86vh;
+      height: 94vh;
+      min-height: 600px;
+      max-height: 920px;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
       color: #fff;
       overflow: hidden;
-      background: #1C1916;
-      padding: 96px 20px 72px;
+      background: #1A1816;
+      padding: 0 24px;
     }
     .hero-bg {
       position: absolute;
@@ -145,51 +136,44 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 42%;
-      transform: scale(1.02);
+      object-position: center center;
     }
     .hero-scrim {
       position: absolute;
       inset: 0;
       background: linear-gradient(
         180deg,
-        rgba(22, 18, 14, 0.56) 0%,
-        rgba(22, 18, 14, 0.42) 48%,
-        rgba(22, 18, 14, 0.72) 100%
+        rgba(18, 16, 14, 0.48) 0%,
+        rgba(18, 16, 14, 0.38) 50%,
+        rgba(18, 16, 14, 0.68) 100%
       );
     }
     .hero-content {
       position: relative;
       z-index: 2;
-      max-width: 720px;
+      max-width: 780px;
     }
-    .hero-eyebrow {
-      display: inline-block;
+    .hero-sub {
       font-size: 11px;
-      letter-spacing: 0.22em;
-      font-weight: 600;
-      color: rgba(255,255,255,0.9);
-      border: 1px solid rgba(255,255,255,0.38);
-      background: rgba(255,255,255,0.1);
-      backdrop-filter: blur(8px);
-      padding: 6px 14px;
-      border-radius: 999px;
-      margin-bottom: 20px;
+      letter-spacing: 0.28em;
+      color: rgba(255,255,255,0.88);
+      margin-bottom: 18px;
+      text-transform: uppercase;
     }
     .hero h1 {
-      font-family: 'Hahmlet', serif;
-      font-size: clamp(28px, 5.4vw, 48px);
-      font-weight: 600;
-      line-height: 1.3;
-      letter-spacing: -0.02em;
-      margin-bottom: 16px;
-      text-shadow: 0 4px 24px rgba(0,0,0,0.35);
+      font-family: 'Bodoni Moda', 'Hahmlet', serif;
+      font-size: clamp(34px, 6vw, 64px);
+      font-weight: 400;
+      letter-spacing: 0.03em;
+      line-height: 1.15;
+      margin-bottom: 18px;
     }
     .hero p {
-      font-size: clamp(14.5px, 2vw, 17px);
-      color: rgba(255,255,255,0.88);
-      max-width: 540px;
-      margin: 0 auto 30px;
+      font-size: clamp(14px, 1.8vw, 16px);
+      font-weight: 300;
+      color: rgba(255,255,255,0.92);
+      line-height: 1.8;
+      margin-bottom: 34px;
     }
     .hero-actions {
       display: flex;
@@ -197,332 +181,371 @@
       flex-wrap: wrap;
       gap: 12px;
     }
-    .btn-glass-primary {
+    .btn-line-white {
+      border: 1px solid rgba(255,255,255,0.78);
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(4px);
+      color: #fff;
+      padding: 12px 28px;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .btn-line-white:hover {
       background: #fff;
       color: var(--ink);
-      text-decoration: none;
-      padding: 13px 26px;
-      border-radius: 999px;
-      font-size: 14px;
-      font-weight: 700;
-      box-shadow: 0 10px 26px rgba(0,0,0,0.22);
     }
-    .btn-glass-outline {
-      background: rgba(255,255,255,0.14);
-      color: #fff;
-      border: 1px solid rgba(255,255,255,0.58);
-      backdrop-filter: blur(8px);
-      text-decoration: none;
-      padding: 13px 24px;
-      border-radius: 999px;
-      font-size: 14px;
-      font-weight: 600;
-    }
-    .scroll-hint {
+    .scroll-line {
       position: absolute;
-      bottom: 22px;
+      bottom: 0;
       left: 50%;
       transform: translateX(-50%);
       z-index: 2;
-      font-size: 10px;
-      letter-spacing: 0.24em;
-      color: rgba(255,255,255,0.72);
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
+      font-size: 9.5px;
+      letter-spacing: 0.28em;
+      color: rgba(255,255,255,0.72);
     }
-    .scroll-hint::after {
+    .scroll-line::after {
       content: "";
       width: 1px;
-      height: 22px;
+      height: 36px;
       background: rgba(255,255,255,0.55);
     }
 
-    /* 공통 섹션 */
-    section {
-      max-width: 1140px;
+    /* 공통 컨테이너 & 타이포 */
+    .wrap {
+      max-width: 1160px;
       margin: 0 auto;
-      padding: 64px 20px;
+      padding: 84px 24px;
     }
-    .sec-label {
+    .band-soft { background: var(--bg-soft); }
+    .eyebrow {
       font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.22em;
       color: var(--gold);
       text-transform: uppercase;
-      margin-bottom: 8px;
+      font-weight: 600;
+      margin-bottom: 12px;
     }
-    .sec-title {
+    .heading {
       font-family: 'Hahmlet', serif;
-      font-size: clamp(22px, 3.6vw, 32px);
-      line-height: 1.35;
+      font-size: clamp(23px, 3.4vw, 34px);
+      font-weight: 500;
+      line-height: 1.4;
       letter-spacing: -0.02em;
-      margin-bottom: 10px;
+      margin-bottom: 14px;
     }
-    .sec-desc {
-      font-size: 14.5px;
-      color: var(--ink-muted);
-      margin-bottom: 30px;
-      max-width: 620px;
+    .lead {
+      font-size: 15px;
+      color: var(--ink-sub);
+      max-width: 560px;
+      font-weight: 400;
     }
+    .link-more {
+      display: inline-block;
+      margin-top: 24px;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--ink);
+      transition: opacity 0.2s ease;
+    }
+    .link-more:hover { opacity: 0.6; }
 
-    /* 2. 스토리 스플릿 (필라테스 린 스타일) */
-    .story-split {
+    /* 2. 에디토리얼 스플릿 스토리 */
+    .split {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 24px;
+      gap: 36px;
       align-items: center;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 24px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
     }
-    .story-img {
+    .split-img {
       width: 100%;
-      height: 280px;
+      aspect-ratio: 4 / 3;
       object-fit: cover;
       display: block;
     }
-    .story-body { padding: 26px 22px 30px; }
-    .story-body p {
-      font-size: 14.5px;
-      color: var(--ink-muted);
-      margin-bottom: 16px;
-    }
 
-    /* 3. 01·02·03 핵심 약속 (리본 스타일) */
-    .promise-grid {
+    /* 3. 리본 스타일 01·02·03 */
+    .promise-row {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 16px;
+      margin-top: 44px;
+      border-top: 1px solid var(--line);
     }
-    .promise-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 24px;
-      box-shadow: var(--shadow);
+    .promise-col {
+      padding: 32px 0;
+      border-bottom: 1px solid var(--line);
     }
     .promise-num {
       font-family: 'Bodoni Moda', serif;
-      font-size: 32px;
-      font-weight: 700;
+      font-size: 28px;
       color: var(--gold);
-      line-height: 1;
       margin-bottom: 12px;
+      line-height: 1;
     }
-    .promise-card h3 { font-size: 17.5px; margin-bottom: 8px; }
-    .promise-card p { font-size: 13.5px; color: var(--ink-muted); }
+    .promise-col h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+    .promise-col p {
+      font-size: 14px;
+      color: var(--ink-sub);
+      line-height: 1.75;
+    }
 
-    /* 4. 고민별 맞춤 카드 (리본 스타일) */
-    .goal-band {
-      background: var(--surface);
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-    }
+    /* 4. 고민별 프로그램 */
     .goal-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 14px;
-    }
-    .goal-card {
-      background: var(--bg);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 22px;
-      transition: transform 0.16s ease, border-color 0.16s ease;
-    }
-    .goal-card:hover { transform: translateY(-2px); border-color: var(--accent); }
-    .goal-tag {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-    .goal-card h3 { font-size: 17px; margin-bottom: 6px; line-height: 1.4; }
-    .goal-card p { font-size: 13.5px; color: var(--ink-muted); }
-
-    /* 5. 수업 형태 (실제 사진 카드) */
-    .class-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-    }
-    .class-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-    }
-    .class-card img {
-      width: 100%;
-      height: 210px;
-      object-fit: cover;
-      display: block;
-    }
-    .class-body { padding: 20px; display: flex; flex-direction: column; gap: 8px; }
-    .class-head { display: flex; justify-content: space-between; align-items: center; }
-    .class-badge {
-      font-size: 11px;
-      font-weight: 700;
-      color: #fff;
-      background: var(--accent);
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-    .class-time { font-size: 12.5px; color: var(--ink-muted); font-weight: 600; }
-    .class-body h3 { font-size: 18px; }
-    .class-body p { font-size: 13.5px; color: var(--ink-muted); }
-
-    /* 6. 스튜디오 갤러리 & 실제 영상 */
-    .media-band {
-      background: var(--surface-warm);
+      gap: 0;
+      margin-top: 40px;
       border-top: 1px solid var(--line);
+    }
+    .goal-cell {
+      padding: 32px 0;
       border-bottom: 1px solid var(--line);
     }
-    .video-grid {
+    .goal-meta {
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    .goal-cell h3 {
+      font-family: 'Hahmlet', serif;
+      font-size: 19px;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+    .goal-cell p {
+      font-size: 14px;
+      color: var(--ink-sub);
+    }
+
+    /* 5. 수업 방식 */
+    .program-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 16px;
-      margin-bottom: 28px;
+      gap: 36px;
+      margin-top: 42px;
     }
-    .video-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-    }
-    .video-card video {
+    .program-item img {
       width: 100%;
-      aspect-ratio: 9 / 14;
-      max-height: 400px;
+      aspect-ratio: 4 / 3;
       object-fit: cover;
-      background: #141210;
       display: block;
+      margin-bottom: 18px;
     }
-    .video-cap {
-      padding: 12px 16px;
-      font-size: 13px;
+    .program-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      margin-bottom: 6px;
       font-weight: 600;
-      color: var(--ink);
     }
-    .photo-strip {
+    .program-item h3 {
+      font-family: 'Hahmlet', serif;
+      font-size: 19px;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+    .program-item p {
+      font-size: 14px;
+      color: var(--ink-sub);
+    }
+
+    /* 6. 풀사이즈 무드 영상 배너 + 갤러리 */
+    .motion-band {
+      position: relative;
+      height: 56vh;
+      min-height: 360px;
+      max-height: 540px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      background: #1A1816;
+    }
+    .motion-band video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .motion-scrim {
+      position: absolute;
+      inset: 0;
+      background: rgba(18, 16, 14, 0.45);
+    }
+    .motion-copy {
+      position: relative;
+      z-index: 2;
+      padding: 0 24px;
+    }
+    .motion-copy h2 {
+      font-family: 'Hahmlet', serif;
+      font-size: clamp(22px, 3.6vw, 34px);
+      font-weight: 400;
+      margin-bottom: 10px;
+    }
+    .motion-copy p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.86);
+      letter-spacing: 0.04em;
+    }
+
+    .gallery-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 12px;
+      margin-top: 40px;
     }
-    .photo-item {
-      border-radius: 14px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      background: #fff;
+    .gallery-item {
       cursor: pointer;
+      overflow: hidden;
     }
-    .photo-item img {
+    .gallery-item img,
+    .gallery-item video {
       width: 100%;
-      height: 150px;
+      aspect-ratio: 4 / 3;
       object-fit: cover;
       display: block;
-      transition: transform 0.25s ease;
+      transition: transform 0.35s ease;
     }
-    .photo-item:hover img { transform: scale(1.03); }
-    .photo-item span {
-      display: block;
-      padding: 8px 10px;
-      font-size: 12px;
-      color: var(--ink-muted);
-      font-weight: 500;
+    .gallery-item:hover img { transform: scale(1.03); }
+    .gallery-cap {
+      font-size: 11.5px;
+      color: var(--ink-sub);
+      padding-top: 8px;
+      letter-spacing: -0.01em;
     }
 
-    /* FAQ */
-    .faq-list { display: grid; gap: 10px; }
-    .faq-item {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      overflow: hidden;
+    /* 7. FAQ */
+    .faq-list {
+      margin-top: 36px;
+      border-top: 1px solid var(--line);
     }
+    .faq-item { border-bottom: 1px solid var(--line); }
     .faq-q {
       width: 100%;
-      text-align: left;
       background: none;
       border: 0;
-      padding: 16px 18px;
+      padding: 20px 0;
+      text-align: left;
       font-family: inherit;
-      font-size: 14.5px;
-      font-weight: 600;
+      font-size: 15px;
+      font-weight: 500;
       color: var(--ink);
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 16px;
       cursor: pointer;
-      gap: 12px;
     }
-    .faq-q span { color: var(--accent); font-size: 18px; flex-shrink: 0; }
+    .faq-q span {
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
     .faq-a {
       display: none;
-      padding: 12px 18px 16px;
-      font-size: 13.5px;
-      color: var(--ink-muted);
-      border-top: 1px solid #F3EEE4;
+      padding-bottom: 22px;
+      font-size: 14px;
+      color: var(--ink-sub);
+      line-height: 1.8;
     }
     .faq-item.open .faq-a { display: block; }
 
-    /* 오시는 길 */
-    .visit-grid {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 24px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
+    /* 8. 오시는 길 & 푸터 */
+    .visit-split {
       display: grid;
       grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
     }
-    .visit-photo {
+    .visit-img {
       width: 100%;
-      height: 230px;
+      aspect-ratio: 4 / 3;
       object-fit: cover;
       display: block;
     }
-    .visit-info { padding: 24px 22px; display: grid; gap: 14px; }
-    .visit-rows { display: grid; gap: 10px; font-size: 14px; }
-    .visit-row strong { display: inline-block; min-width: 72px; color: var(--accent); }
-    .visit-btns { display: flex; flex-wrap: wrap; gap: 10px; }
-    .btn-primary {
-      background: var(--accent);
-      color: #fff;
-      text-decoration: none;
-      padding: 12px 20px;
-      border-radius: 999px;
-      font-size: 13.5px;
-      font-weight: 600;
+    .visit-table {
+      border-top: 1px solid var(--line);
+      margin-top: 24px;
     }
-    .btn-secondary {
-      background: var(--surface-warm);
+    .visit-row {
+      display: flex;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+    }
+    .visit-row strong {
+      min-width: 72px;
+      font-weight: 500;
+      color: var(--ink-sub);
+    }
+    .visit-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 26px;
+    }
+    .btn-dark {
+      background: var(--ink);
+      color: #fff;
+      padding: 12px 24px;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+    }
+    .btn-outline {
+      border: 1px solid var(--ink);
       color: var(--ink);
-      border: 1px solid var(--line);
-      text-decoration: none;
-      padding: 12px 18px;
-      border-radius: 999px;
-      font-size: 13.5px;
-      font-weight: 600;
+      padding: 12px 22px;
+      font-size: 13px;
+      letter-spacing: 0.04em;
     }
 
-    /* 사진 라이트박스 */
+    footer {
+      background: var(--dark);
+      color: rgba(255,255,255,0.68);
+      padding: 48px 24px;
+      font-size: 12px;
+      line-height: 1.9;
+    }
+    .footer-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .footer-brand {
+      font-family: 'Bodoni Moda', serif;
+      font-size: 16px;
+      letter-spacing: 0.18em;
+      color: #fff;
+    }
+
+    /* 라이트박스 */
     .lightbox {
       position: fixed;
       inset: 0;
-      background: rgba(16, 14, 12, 0.88);
+      background: rgba(15, 14, 12, 0.92);
       z-index: 100;
       display: none;
       align-items: center;
@@ -530,73 +553,35 @@
       padding: 20px;
     }
     .lightbox.open { display: flex; }
-    .lightbox img {
-      max-width: 100%;
-      max-height: 85vh;
-      border-radius: 12px;
-      object-fit: contain;
-    }
+    .lightbox img { max-width: 100%; max-height: 86vh; object-fit: contain; }
     .lightbox-close {
       position: absolute;
       top: 18px;
-      right: 18px;
-      background: rgba(255,255,255,0.2);
-      color: #fff;
+      right: 20px;
+      background: none;
       border: 0;
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      font-size: 20px;
+      color: #fff;
+      font-size: 28px;
       cursor: pointer;
-    }
-
-    /* 모바일 하단 바 */
-    .bottom-bar {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: rgba(255,255,255,0.95);
-      backdrop-filter: blur(10px);
-      border-top: 1px solid var(--line);
-      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
-      display: flex;
-      gap: 10px;
-      z-index: 40;
-    }
-    .bottom-bar a {
-      flex: 1;
-      text-align: center;
-      text-decoration: none;
-      padding: 11px 12px;
-      border-radius: 12px;
-      font-size: 13.5px;
-      font-weight: 700;
-    }
-    .bar-call { background: var(--accent); color: #fff; }
-    .bar-blog { background: var(--surface-warm); color: var(--ink); border: 1px solid var(--line); }
-
-    footer {
-      text-align: center;
-      padding: 26px 20px;
-      font-size: 12px;
-      color: var(--ink-muted);
     }
 
     @media (min-width: 768px) {
       .nav-links { display: flex; }
-      .story-split { grid-template-columns: 1fr 1fr; }
-      .story-img { height: 100%; min-height: 360px; }
-      .story-body { padding: 44px; }
-      .promise-grid { grid-template-columns: repeat(3, 1fr); }
-      .goal-grid { grid-template-columns: repeat(2, 1fr); }
-      .class-grid { grid-template-columns: repeat(3, 1fr); }
-      .video-grid { grid-template-columns: repeat(3, 1fr); }
-      .photo-strip { grid-template-columns: repeat(4, 1fr); }
-      .visit-grid { grid-template-columns: 1fr 1.15fr; }
-      .visit-photo { height: 100%; min-height: 280px; }
-      .bottom-bar { display: none; }
-      body { padding-bottom: 24px; }
+      .wrap { padding: 112px 32px; }
+      .split { grid-template-columns: 1.05fr 0.95fr; gap: 64px; }
+      .promise-row {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+        border-bottom: 1px solid var(--line);
+      }
+      .promise-col { border-bottom: 0; padding: 36px 0; }
+      .goal-grid {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 56px;
+      }
+      .program-grid { grid-template-columns: repeat(3, 1fr); gap: 28px; }
+      .gallery-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+      .visit-split { grid-template-columns: 1fr 1fr; gap: 56px; }
     }
   </style>
 </head>
@@ -604,242 +589,228 @@
   <header id="siteHeader">
     <div class="nav-inner">
       <a href="#top" class="brand">
-        <strong>영바이필라테스</strong>
-        <span>YOUNGBY PILATES · SUNCHEON</span>
+        <span class="brand-en">YOUNGBY</span>
+        <span class="brand-ko">영바이필라테스</span>
       </a>
       <nav class="nav-links">
-        <a href="#story">스튜디오</a>
-        <a href="#goals">고민별 케어</a>
-        <a href="#programs">수업 안내</a>
-        <a href="#gallery">공간 · 영상</a>
-        <a href="#visit">오시는 길</a>
+        <a href="#story">STORY</a>
+        <a href="#goals">PROGRAM</a>
+        <a href="#lessons">LESSON</a>
+        <a href="#gallery">STUDIO</a>
+        <a href="#visit">LOCATION</a>
       </nav>
-      <a href="tel:010-2661-8740" class="nav-cta">체험 상담 문의</a>
+      <a href="tel:010-2661-8740" class="nav-cta">체험 상담</a>
     </div>
   </header>
 
   <main id="top">
-    <!-- 1. 풀스크린 실제 사진 히어로 -->
+    <!-- 1. 풀스크린 배경 자동재생 동영상 히어로 -->
     <div class="hero">
-      <img class="hero-bg" src="assets/hero-reformer.jpg" alt="순천 영바이필라테스 리포머 스튜디오 전경" />
+      <video class="hero-bg" autoplay muted loop playsinline poster="assets/hero-reformer.jpg">
+        <source src="assets/video-1.mp4" type="video/mp4" />
+      </video>
       <div class="hero-scrim"></div>
       <div class="hero-content">
-        <span class="hero-eyebrow">SUNCHEON · TRIMAJE 1-DANJI</span>
-        <h1>당신의 일상에<br />가장 바른 움직임을 더합니다</h1>
-        <p>모티피지오 3D 체형분석으로 내 몸의 균형을 먼저 살피고,<br />1:1 개인부터 3:1 소그룹까지 정교하게 설계합니다.</p>
+        <div class="hero-sub">YOUNGBY PILATES · SUNCHEON</div>
+        <h1>Align Your Body</h1>
+        <p>한 사람의 움직임에 온전히 집중하는 시간.<br />모티피지오 3D 체형분석 기반 순천 조례동 프라이빗 필라테스</p>
         <div class="hero-actions">
-          <a href="tel:010-2661-8740" class="btn-glass-primary">방문 · 체험 상담하기</a>
-          <a href="#gallery" class="btn-glass-outline">스튜디오 둘러보기</a>
+          <a href="tel:010-2661-8740" class="btn-line-white">1:1 체험 상담하기</a>
+          <a href="#gallery" class="btn-line-white">스튜디오 둘러보기</a>
         </div>
       </div>
-      <div class="scroll-hint">SCROLL</div>
+      <div class="scroll-line">SCROLL</div>
     </div>
 
-    <!-- 2. 스튜디오 철학 -->
-    <section id="story">
-      <div class="story-split">
-        <img class="story-img" src="assets/exterior-night.jpg" alt="영바이필라테스 트리마제 1단지 스튜디오 외관" />
-        <div class="story-body">
-          <div class="sec-label">Youngby Story</div>
-          <h2 class="sec-title">느낌이 아닌, 데이터와 세심함으로</h2>
-          <p>같은 동작을 해도 사람마다 쓰는 근육과 보상 패턴이 다릅니다. 영바이필라테스는 3D 체형분석과 1:1·소수정예 지도를 통해 회원님이 스스로 몸의 변화를 이해하고 일상에서도 바른 자세를 유지하도록 돕습니다.</p>
-          <a href="https://blog.naver.com/youngbypilates" class="btn-secondary">네이버 블로그에서 수업 기록 보기 →</a>
+    <!-- 2. 스튜디오 스토리 -->
+    <section class="wrap" id="story">
+      <div class="split">
+        <img class="split-img" src="assets/hero-reformer.jpg" alt="영바이필라테스 리포머 룸" />
+        <div>
+          <div class="eyebrow">YOUNGBY STORY</div>
+          <h2 class="heading">느낌이 아니라,<br />데이터와 정렬로 시작합니다</h2>
+          <p class="lead">같은 동작을 해도 사람마다 몸이 쓰는 방식이 다릅니다. 영바이필라테스는 모티피지오 3D 체형분석으로 현재의 불균형을 먼저 살피고, 1:1부터 3:1 소수정예까지 회원님께 꼭 맞는 기구와 움직임을 설계합니다.</p>
+          <a href="https://blog.naver.com/youngbypilates" class="link-more">네이버 블로그에서 수업 기록 보기</a>
         </div>
       </div>
     </section>
 
-    <!-- 3. 01·02·03 핵심 기준 -->
-    <section style="padding-top: 10px;">
-      <div class="sec-label">Why Youngby</div>
-      <h2 class="sec-title">영바이필라테스가 다른 세 가지 기준</h2>
-      <p class="sec-desc">원장 직강 체계와 검증된 출강 경력으로 처음 오시는 분도 안심하고 운동할 수 있습니다.</p>
-      <div class="promise-grid">
-        <div class="promise-card">
-          <div class="promise-num">01</div>
-          <h3>모티피지오 3D 체형분석</h3>
-          <p>거북목·라운드숄더·골반 비대칭을 정밀 스캔으로 확인한 뒤, 회원님만의 맞춤 운동 방향을 정합니다.</p>
-        </div>
-        <div class="promise-card">
-          <div class="promise-num">02</div>
-          <h3>80명 규모 기관 · 단체 출강</h3>
-          <p>순천 지역 초·중학교와 구례 지리산수련원 80명 단체 강의까지 다뤄 본 폭넓은 현장 노하우를 갖췄습니다.</p>
-        </div>
-        <div class="promise-card">
-          <div class="promise-num">03</div>
-          <h3>원장 · 부원장 밀착 소수정예</h3>
-          <p>1:1 개인, 2:1 듀엣, 최대 3:1 소그룹으로 강사의 시선이 놓치지 않는 디테일한 교정을 제공합니다.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. 고민별 맞춤 케어 -->
-    <div class="goal-band" id="goals">
-      <section>
-        <div class="sec-label">By Your Goal</div>
-        <h2 class="sec-title">지금 내 몸은 어떤 도움이 필요한가요?</h2>
-        <p class="sec-desc">목적에 따라 사용하는 기구와 움직임의 깊이가 달라집니다.</p>
-        <div class="goal-grid">
-          <div class="goal-card">
-            <span class="goal-tag">체형교정</span>
-            <h3>거북목 · 라운드숄더 · 척추측만</h3>
-            <p>무너진 상체 정렬과 좌우 비대칭을 바로잡아 가볍고 곧은 체형 라인을 만듭니다.</p>
+    <!-- 3. 세 가지 기준 -->
+    <div class="band-soft">
+      <section class="wrap">
+        <div class="eyebrow">YOUNGBY PROMISE</div>
+        <h2 class="heading">영바이필라테스가 지키는 세 가지 기준</h2>
+        <div class="promise-row">
+          <div class="promise-col">
+            <div class="promise-num">01</div>
+            <h3>모티피지오 3D 체형분석</h3>
+            <p>눈대중이 아닌 3D 체형 스캔 데이터를 바탕으로 거북목·굽은 등·골반 비대칭을 정확히 파악하고 수업 방향을 잡습니다.</p>
           </div>
-          <div class="goal-card">
-            <span class="goal-tag">통증 · 재활</span>
-            <h3>허리 · 어깨 · 골반의 반복되는 뻐근함</h3>
-            <p>속근육 코어를 안전하게 깨워 관절에 부담 없는 움직임과 통증 완화를 돕습니다.</p>
+          <div class="promise-col">
+            <div class="promise-num">02</div>
+            <h3>80명 규모 기관 · 단체 출강</h3>
+            <p>순천 지역 초·중학교와 구례 지리산수련원 80명 단체 강의까지, 다양한 연령과 체형을 지도해 온 검증된 현장 경력을 갖췄습니다.</p>
           </div>
-          <div class="goal-card">
-            <span class="goal-tag">산전 · 산후</span>
-            <h3>임신 중 체력 관리부터 산후 100일 회복</h3>
-            <p>시기별 몸 변화에 맞춰 골반저근과 복부 코어를 안정적으로 회복할 수 있게 지도합니다.</p>
-          </div>
-          <div class="goal-card">
-            <span class="goal-tag">키즈 · 시니어</span>
-            <h3>성장기 바른 자세 &amp; 활력 있는 시니어</h3>
-            <p>연령과 체력에 맞춘 안전한 기구 세팅으로 성장과 근력 유지를 돕습니다.</p>
+          <div class="promise-col">
+            <div class="promise-num">03</div>
+            <h3>원장 · 부원장 밀착 케어</h3>
+            <p>대규모 인원에 섞이지 않도록 1:1 개인, 2:1 듀엣, 최대 3:1 소그룹으로 동작 하나하나의 정렬을 끝까지 챙깁니다.</p>
           </div>
         </div>
       </section>
     </div>
 
-    <!-- 5. 수업 방식 (실제 사진 카드) -->
-    <section id="programs">
-      <div class="sec-label">Programs</div>
-      <h2 class="sec-title">나에게 맞는 레슨을 선택하세요</h2>
-      <p class="sec-desc">전 수업 50분 기준, 원장님과 상담 후 목표와 일정에 맞게 배정해 드립니다.</p>
-      <div class="class-grid">
-        <div class="class-card">
-          <img src="assets/class-lesson.jpg" alt="영바이필라테스 1:1 및 체형 교정 수업 장면" />
-          <div class="class-body">
-            <div class="class-head">
-              <span class="class-badge">1:1 PRIVATE</span>
-              <span class="class-time">50분</span>
-            </div>
+    <!-- 4. 고민별 프로그램 -->
+    <section class="wrap" id="goals">
+      <div class="eyebrow">BY YOUR GOAL</div>
+      <h2 class="heading">지금 내 몸은 어떤 도움이 필요한가요?</h2>
+      <p class="lead">회원님의 현재 상태와 생활 습관에 맞춰 기구와 난이도를 다르게 구성합니다.</p>
+      <div class="goal-grid">
+        <div class="goal-cell">
+          <div class="goal-meta">01 · BODY ALIGNMENT</div>
+          <h3>거북목 · 라운드숄더 · 척추측만</h3>
+          <p>오래 앉아 있는 일과 스마트폰 사용으로 무너진 상체 정렬과 좌우 균형을 바로잡아 가벼운 움직임을 회복합니다.</p>
+        </div>
+        <div class="goal-cell">
+          <div class="goal-meta">02 · PAIN &amp; REHAB</div>
+          <h3>허리 · 어깨 · 골반의 반복되는 통증</h3>
+          <p>약해진 속근육 코어를 안전하게 깨워 관절에 무리가 가지 않는 올바른 움직임 패턴을 익힙니다.</p>
+        </div>
+        <div class="goal-cell">
+          <div class="goal-meta">03 · PRENATAL &amp; POSTNATAL</div>
+          <h3>산전 · 산후 100일 회복 케어</h3>
+          <p>주수별 몸 변화와 출산 후 회복 단계에 맞춰 골반저근과 복부 코어를 무리 없이 안정화합니다.</p>
+        </div>
+        <div class="goal-cell">
+          <div class="goal-meta">04 · KIDS &amp; SENIOR</div>
+          <h3>키즈 성장 · 시니어 근력 유지</h3>
+          <p>성장기 아이들의 바른 자세부터 시니어의 균형감각과 근력 유지까지 연령별 맞춤 수업을 진행합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 풀블리드 무드 영상 배너 -->
+    <div class="motion-band">
+      <video autoplay muted loop playsinline poster="assets/studio-chair.jpg">
+        <source src="assets/video-2.mp4" type="video/mp4" />
+      </video>
+      <div class="motion-scrim"></div>
+      <div class="motion-copy">
+        <h2>호흡과 정렬이 만들어 내는<br />조용하지만 분명한 변화</h2>
+        <p>YOUNGBY PILATES PRIVATE STUDIO</p>
+      </div>
+    </div>
+
+    <!-- 6. 레슨 형태 -->
+    <div class="band-soft" id="lessons">
+      <section class="wrap">
+        <div class="eyebrow">PROGRAMS</div>
+        <h2 class="heading">나에게 맞는 레슨 형태</h2>
+        <p class="lead">모든 수업은 50분 기준으로 진행되며, 첫 상담 시 체형 분석 후 알맞은 과정을 안내해 드립니다.</p>
+        <div class="program-grid">
+          <div class="program-item">
+            <img src="assets/class-lesson.jpg" alt="1:1 개인 레슨 수업 모습" />
+            <div class="program-meta"><span>PRIVATE 1:1</span><span>50 MIN</span></div>
             <h3>1:1 개인 레슨</h3>
-            <p>통증 케어, 산전·산후, 정밀 체형교정 등 내 몸 상태에 100% 맞춘 전담 수업입니다.</p>
+            <p>통증 케어, 산전·산후, 정밀 체형교정 등 오롯이 나에게 집중하는 전담 수업입니다.</p>
           </div>
-        </div>
-        <div class="class-card">
-          <img src="assets/studio-chair.jpg" alt="체어 기구와 영바이필라테스 스튜디오" />
-          <div class="class-body">
-            <div class="class-head">
-              <span class="class-badge">2:1 DUET</span>
-              <span class="class-time">50분</span>
-            </div>
+          <div class="program-item">
+            <img src="assets/studio-chair.jpg" alt="2:1 듀엣 레슨 공간" />
+            <div class="program-meta"><span>DUET 2:1</span><span>50 MIN</span></div>
             <h3>2:1 듀엣 레슨</h3>
-            <p>부부·가족·친구가 함께 호흡을 맞추며 즐겁고 섬세하게 지도받는 맞춤 수업입니다.</p>
+            <p>부부·가족·지인과 함께 운동하며 서로 동기를 얻고, 각자의 체형에 맞게 지도받습니다.</p>
           </div>
-        </div>
-        <div class="class-card">
-          <img src="assets/studio-reformer-2.jpg" alt="인투필라테스 리포머 3대" />
-          <div class="class-body">
-            <div class="class-head">
-              <span class="class-badge">3:1 GROUP</span>
-              <span class="class-time">50분</span>
-            </div>
+          <div class="program-item">
+            <img src="assets/studio-reformer-2.jpg" alt="3:1 소그룹 리포머 룸" />
+            <div class="program-meta"><span>GROUP 3:1</span><span>50 MIN</span></div>
             <h3>3:1 소그룹 레슨</h3>
-            <p>최대 3인 정원으로 한 분 한 분의 자세를 끝까지 놓치지 않는 프라이빗 소그룹입니다.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. 실제 공간 갤러리 & 수업 영상 -->
-    <div class="media-band" id="gallery">
-      <section>
-        <div class="sec-label">Studio &amp; Motion</div>
-        <h2 class="sec-title">영바이필라테스 실제 공간과 움직임</h2>
-        <p class="sec-desc">따뜻한 조명과 정돈된 기구, 실제 수업 움직임을 영상과 사진으로 먼저 만나보세요. 사진은 누르면 크게 볼 수 있어요.</p>
-
-        <div class="video-grid">
-          <div class="video-card">
-            <video src="assets/video-1.mp4" controls playsinline preload="metadata" poster="assets/hero-reformer.jpg"></video>
-            <div class="video-cap">스튜디오 움직임 스케치 01</div>
-          </div>
-          <div class="video-card">
-            <video src="assets/video-2.mp4" controls playsinline preload="metadata" poster="assets/studio-chair.jpg"></video>
-            <div class="video-cap">스튜디오 움직임 스케치 02</div>
-          </div>
-          <div class="video-card">
-            <video src="assets/video-3.mp4" controls playsinline preload="metadata" poster="assets/class-lesson.jpg"></video>
-            <div class="video-cap">스튜디오 움직임 스케치 03</div>
-          </div>
-        </div>
-
-        <div class="photo-strip">
-          <div class="photo-item" onclick="openLightbox('assets/hero-reformer.jpg')">
-            <img src="assets/hero-reformer.jpg" alt="리포머 룸 전경" />
-            <span>리포머 &amp; 타워 룸</span>
-          </div>
-          <div class="photo-item" onclick="openLightbox('assets/studio-chair.jpg')">
-            <img src="assets/studio-chair.jpg" alt="체어 기구 공간" />
-            <span>체어 &amp; 기구 공간</span>
-          </div>
-          <div class="photo-item" onclick="openLightbox('assets/studio-reformer-2.jpg')">
-            <img src="assets/studio-reformer-2.jpg" alt="인투필라테스 리포머" />
-            <span>1인 1기구 프라이빗 세팅</span>
-          </div>
-          <div class="photo-item" onclick="openLightbox('assets/class-lesson.jpg')">
-            <img src="assets/class-lesson.jpg" alt="실제 수업 모습" />
-            <span>1:1 · 듀엣 밀착 지도</span>
-          </div>
-          <div class="photo-item" onclick="openLightbox('assets/exterior-night.jpg')">
-            <img src="assets/exterior-night.jpg" alt="야간 정면 외관" />
-            <span>스튜디오 야간 외관</span>
-          </div>
-          <div class="photo-item" onclick="openLightbox('assets/exterior-side.jpg')">
-            <img src="assets/exterior-side.jpg" alt="야간 대각선 외관" />
-            <span>따뜻한 조명 전경</span>
-          </div>
-          <div class="photo-item" onclick="openLightbox('assets/entrance.jpg')">
-            <img src="assets/entrance.jpg" alt="스튜디오 입구" />
-            <span>스튜디오 출입구</span>
-          </div>
-          <div class="photo-item" onclick="openLightbox('assets/exterior-day.jpg')">
-            <img src="assets/exterior-day.jpg" alt="낮 시간 매장 외관" />
-            <span>트리마제 1단지 상가</span>
+            <p>최대 3인 정원으로 강사의 시선이 놓치지 않는 선에서 꾸준히 운동할 수 있습니다.</p>
           </div>
         </div>
       </section>
     </div>
 
-    <!-- 7. FAQ -->
-    <section id="faq">
-      <div class="sec-label">FAQ</div>
-      <h2 class="sec-title">예약 전, 궁금한 것들</h2>
-      <div class="faq-list">
-        <div class="faq-item open">
-          <button class="faq-q" type="button">몸이 아주 뻣뻣하거나 필라테스가 처음이어도 괜찮나요? <span>−</span></button>
-          <div class="faq-a">물론입니다. 첫 상담 시 모티피지오 3D 체형분석으로 현재 몸 상태를 함께 확인하고, 호흡과 기본 정렬부터 차근차근 맞춰 드립니다.</div>
+    <!-- 7. 스튜디오 공간 & 무브먼트 갤러리 -->
+    <section class="wrap" id="gallery">
+      <div class="eyebrow">STUDIO GALLERY</div>
+      <h2 class="heading">영바이필라테스 공간 둘러보기</h2>
+      <p class="lead">사진을 누르면 크게 보실 수 있습니다.</p>
+      <div class="gallery-grid">
+        <div class="gallery-item" onclick="openLightbox('assets/hero-reformer.jpg')">
+          <img src="assets/hero-reformer.jpg" alt="리포머와 타워 룸" />
+          <div class="gallery-cap">리포머 · 타워 룸</div>
         </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">1:1과 3:1 소그룹 중 어떤 수업이 맞을까요? <span>+</span></button>
-          <div class="faq-a">허리·목 통증이 있거나 산전·산후 회복이 목적이라면 1:1을 추천하고, 전반적인 체형 관리와 꾸준한 운동 습관이 목표라면 3:1 소그룹도 아주 좋습니다.</div>
+        <div class="gallery-item" onclick="openLightbox('assets/studio-chair.jpg')">
+          <img src="assets/studio-chair.jpg" alt="체어 기구 공간" />
+          <div class="gallery-cap">체어 · 기구 공간</div>
         </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">주차와 위치는 어떻게 되나요? <span>+</span></button>
-          <div class="faq-a">순천시 왕조로 55, 트리마제 순천 1단지 129동 B3층 136호(단지 내 상가)에 있으며, 단지 내 주차장을 편리하게 이용하실 수 있습니다.</div>
+        <div class="gallery-item" onclick="openLightbox('assets/studio-reformer-2.jpg')">
+          <img src="assets/studio-reformer-2.jpg" alt="인투필라테스 리포머 3대" />
+          <div class="gallery-cap">1인 1기구 프라이빗 세팅</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox('assets/class-lesson.jpg')">
+          <img src="assets/class-lesson.jpg" alt="실제 수업 지도 모습" />
+          <div class="gallery-cap">1:1 · 듀엣 밀착 지도</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox('assets/exterior-night.jpg')">
+          <img src="assets/exterior-night.jpg" alt="야간 정면 외관" />
+          <div class="gallery-cap">스튜디오 야간 외관</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox('assets/exterior-side.jpg')">
+          <img src="assets/exterior-side.jpg" alt="야간 조명 전경" />
+          <div class="gallery-cap">트리마제 1단지 상가</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox('assets/entrance.jpg')">
+          <img src="assets/entrance.jpg" alt="스튜디오 입구" />
+          <div class="gallery-cap">스튜디오 출입구</div>
+        </div>
+        <div class="gallery-item">
+          <video autoplay muted loop playsinline poster="assets/exterior-day.jpg">
+            <source src="assets/video-3.mp4" type="video/mp4" />
+          </video>
+          <div class="gallery-cap">스튜디오 무드 영상</div>
         </div>
       </div>
     </section>
 
-    <!-- 8. 오시는 길 -->
-    <section id="visit" style="padding-top: 10px;">
-      <div class="sec-label">Location &amp; Contact</div>
-      <h2 class="sec-title">영바이필라테스 오시는 길</h2>
-      <div class="visit-grid">
-        <img class="visit-photo" src="assets/exterior-side.jpg" alt="영바이필라테스 야간 외관" />
-        <div class="visit-info">
-          <div class="visit-rows">
-            <div class="visit-row"><strong>주소</strong> 전남 순천시 왕조로 55, 트리마제순천1단지 129동 B3층 136호 (조례동)</div>
-            <div class="visit-row"><strong>운영시간</strong> 평일 07:00 – 22:00 · 토요일 09:00 – 15:00 · 일요일 및 공휴일 휴무</div>
-            <div class="visit-row"><strong>전화문의</strong> 010-2661-8740 (모든 상담은 예약제로 운영됩니다)</div>
+    <!-- 8. FAQ -->
+    <div class="band-soft">
+      <section class="wrap">
+        <div class="eyebrow">FAQ</div>
+        <h2 class="heading">예약 전, 자주 묻는 질문</h2>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-q" type="button">필라테스가 처음이고 몸이 뻣뻣한데 괜찮을까요? <span>−</span></button>
+            <div class="faq-a">네, 처음 시작하시는 분이 대부분입니다. 첫 시간에 모티피지오 3D 체형분석과 기본 호흡부터 차근차근 맞춰 드리기 때문에 유연하지 않으셔도 부담 없이 따라오실 수 있습니다.</div>
           </div>
-          <div class="visit-btns">
-            <a href="tel:010-2661-8740" class="btn-primary">전화 상담 연결</a>
-            <a href="https://map.naver.com/p/entry/place/2024180884" class="btn-secondary">네이버 지도</a>
-            <a href="https://blog.naver.com/youngbypilates" class="btn-secondary">네이버 블로그</a>
+          <div class="faq-item">
+            <button class="faq-q" type="button">1:1 개인과 3:1 소그룹 중 어떤 것을 선택해야 하나요? <span>+</span></button>
+            <div class="faq-a">허리·목 통증이 있거나 산전·산후 회복 중이라면 1:1을 권해 드리고, 전반적인 체형 관리와 꾸준한 운동 습관이 목표라면 3:1 소그룹도 좋습니다. 상담 때 함께 정해 드립니다.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">주차와 위치는 어떻게 되나요? <span>+</span></button>
+            <div class="faq-a">순천시 왕조로 55, 트리마제 순천 1단지 129동 B3층 136호(단지 내 상가)에 위치해 있으며, 단지 내 주차장을 편리하게 이용하실 수 있습니다.</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 9. 오시는 길 -->
+    <section class="wrap" id="visit">
+      <div class="visit-split">
+        <img class="visit-img" src="assets/exterior-side.jpg" alt="영바이필라테스 위치 안내" />
+        <div>
+          <div class="eyebrow">LOCATION &amp; CONTACT</div>
+          <h2 class="heading">영바이필라테스 오시는 길</h2>
+          <div class="visit-table">
+            <div class="visit-row"><strong>주소</strong><span>전남 순천시 왕조로 55, 트리마제순천1단지 129동 B3층 136호 (조례동)</span></div>
+            <div class="visit-row"><strong>운영시간</strong><span>평일 07:00 – 22:00 · 토요일 09:00 – 15:00 · 일요일 및 공휴일 휴무</span></div>
+            <div class="visit-row"><strong>문의</strong><span>010-2661-8740 (모든 상담은 예약제로 운영됩니다)</span></div>
+          </div>
+          <div class="visit-actions">
+            <a href="tel:010-2661-8740" class="btn-dark">전화 상담 연결</a>
+            <a href="https://map.naver.com/p/entry/place/2024180884" class="btn-outline">네이버 지도</a>
+            <a href="https://blog.naver.com/youngbypilates" class="btn-outline">네이버 블로그</a>
           </div>
         </div>
       </div>
@@ -847,14 +818,12 @@
   </main>
 
   <footer>
-    영바이필라테스 · 대표 강지영 · 사업자등록번호 601-08-05823<br />
-    전남 순천시 왕조로 55, 트리마제순천1단지 129동 B3층 136호
+    <div class="footer-inner">
+      <div class="footer-brand">YOUNGBY PILATES</div>
+      <div>영바이필라테스 · 대표 강지영 · 사업자등록번호 601-08-05823</div>
+      <div>전남 순천시 왕조로 55, 트리마제순천1단지 129동 B3층 136호 · TEL 010-2661-8740</div>
+    </div>
   </footer>
-
-  <div class="bottom-bar">
-    <a href="tel:010-2661-8740" class="bar-call">📞 상담 전화하기</a>
-    <a href="https://blog.naver.com/youngbypilates" class="bar-blog">📝 블로그 보기</a>
-  </div>
 
   <div class="lightbox" id="lightbox" onclick="closeLightbox()">
     <button class="lightbox-close" type="button" aria-label="닫기">×</button>
