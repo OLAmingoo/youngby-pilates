@@ -166,6 +166,11 @@
       background: #1A1816;
       padding: 0 24px;
     }
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      margin: 0;
+    }
     .hero-bg {
       position: absolute;
       inset: 0;
@@ -174,6 +179,7 @@
       object-fit: cover;
       object-position: center center;
     }
+    .hero-media figcaption { display: none; }
     .hero-scrim {
       position: absolute;
       inset: 0;
@@ -442,6 +448,7 @@
       color: rgba(255,255,255,0.86);
       letter-spacing: 0.04em;
     }
+    .motion-copy .eyebrow { display: none; }
 
     .gallery-grid {
       display: grid;
@@ -618,6 +625,106 @@
       .program-grid { grid-template-columns: repeat(3, 1fr); gap: 28px; }
       .gallery-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; }
       .visit-split { grid-template-columns: 1fr 1fr; gap: 56px; }
+
+      /* ── PC·태블릿(768px~): 세로 영상이 잘리지 않는 에디토리얼 히어로 ── */
+      .hero {
+        height: auto;
+        min-height: 0;
+        max-height: none;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        column-gap: clamp(40px, 5vw, 88px);
+        text-align: left;
+        padding: clamp(108px, 13vh, 148px) max(32px, calc((100% - 1160px) / 2)) clamp(64px, 8vh, 92px);
+      }
+      .hero-media {
+        position: relative;
+        inset: auto;
+        order: 2;
+        justify-self: end;
+      }
+      .hero-bg {
+        position: static;
+        inset: auto;
+        display: block;
+        width: clamp(220px, 25vw, 352px);
+        height: auto;
+        max-height: min(74vh, 680px);
+        aspect-ratio: 9 / 16;
+        object-fit: cover;
+        object-position: center center;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        box-shadow: 0 34px 70px -34px rgba(0, 0, 0, 0.8);
+      }
+      .hero-media figcaption {
+        display: block;
+        margin-top: 14px;
+        text-align: right;
+        font-size: 9px;
+        letter-spacing: 0.26em;
+        color: rgba(255, 255, 255, 0.52);
+      }
+      .hero-scrim { display: none; }
+      .scroll-line { display: none; }
+      .hero-content { order: 1; max-width: 620px; }
+      .hero-sub { margin-bottom: 22px; }
+      .hero h1 {
+        font-size: clamp(44px, 4.8vw, 74px);
+        margin-bottom: 20px;
+      }
+      .hero p {
+        font-size: 15.5px;
+        max-width: 480px;
+        margin-bottom: 30px;
+      }
+      .hero-actions {
+        justify-content: flex-start;
+        max-width: 440px;
+        padding-top: 26px;
+        border-top: 1px solid rgba(255, 255, 255, 0.16);
+      }
+
+      /* ── PC·태블릿: 무드 영상 밴드도 세로 원본 비율로 ── */
+      .motion-band {
+        height: auto;
+        min-height: 0;
+        max-height: none;
+        display: grid;
+        grid-template-columns: auto minmax(0, 470px);
+        justify-content: center;
+        align-items: center;
+        column-gap: clamp(44px, 5.5vw, 84px);
+        text-align: left;
+        padding: clamp(72px, 9vh, 104px) max(32px, calc((100% - 1160px) / 2));
+      }
+      .motion-band video {
+        position: static;
+        inset: auto;
+        grid-column: 1;
+        grid-row: 1;
+        width: clamp(196px, 20vw, 288px);
+        height: auto;
+        max-height: min(64vh, 540px);
+        aspect-ratio: 9 / 16;
+        object-fit: cover;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+      }
+      .motion-scrim { display: none; }
+      .motion-copy {
+        grid-column: 2;
+        grid-row: 1;
+        padding: 0;
+        text-align: left;
+      }
+      .motion-copy .eyebrow { display: block; color: #C8A882; }
+      .motion-copy h2 { margin-bottom: 14px; }
+
+      /* ── PC·태블릿: 갤러리 세로 영상은 잘라내지 않고 전체 표시 ── */
+      .gallery-item video {
+        object-fit: contain;
+        background: #12100E;
+      }
     }
   </style>
 </head>
@@ -642,9 +749,12 @@
   <main id="top">
     <!-- 1. 풀스크린 배경 자동재생 동영상 히어로 -->
     <div class="hero">
-      <video class="hero-bg" autoplay muted loop playsinline poster="assets/hero-reformer.jpg">
-        <source src="assets/video-1.mp4" type="video/mp4" />
-      </video>
+      <figure class="hero-media">
+        <video class="hero-bg" autoplay muted loop playsinline poster="assets/hero-reformer.jpg">
+          <source src="assets/video-1.mp4" type="video/mp4" />
+        </video>
+        <figcaption>SUNCHEON · PRIVATE STUDIO</figcaption>
+      </figure>
       <div class="hero-scrim"></div>
       <div class="hero-content">
         <div class="hero-sub">YOUNGBY PILATES · SUNCHEON</div>
@@ -732,6 +842,7 @@
       </video>
       <div class="motion-scrim"></div>
       <div class="motion-copy">
+        <div class="eyebrow">STUDIO MOOD</div>
         <h2>호흡과 정렬이 만들어 내는<br />조용하지만 분명한 변화</h2>
         <p>YOUNGBY PILATES PRIVATE STUDIO</p>
       </div>
