@@ -154,6 +154,23 @@
       background: var(--ink);
       color: #fff;
     }
+    .nav-end { display: flex; align-items: center; gap: 8px; }
+    .nav-column {
+      display: none;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      background: rgba(255, 255, 255, 0.06);
+      padding: 6px 12px;
+      white-space: nowrap;
+      transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+    header.scrolled .nav-column {
+      color: var(--ink);
+      background: transparent;
+      border-color: rgba(26, 24, 22, 0.32);
+    }
 
     /* 1. 풀스크린 비디오 히어로 */
     .hero {
@@ -518,6 +535,68 @@
     }
     .faq-item.open .faq-a { display: block; }
 
+    /* 9. 스튜디오 칼럼 */
+    .column-feature {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      margin-top: 40px;
+      padding-top: 36px;
+      border-top: 1px solid var(--line);
+      align-items: start;
+    }
+    .column-feature-figure { overflow: hidden; background: var(--bg-soft); }
+    .column-feature-figure img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+    .column-feature:hover .column-feature-figure img { transform: scale(1.03); }
+    .column-feature-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 10.5px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .column-feature-meta span + span::before {
+      content: "·";
+      margin-right: 8px;
+      color: #C9C1B4;
+    }
+    .column-feature h3 {
+      font-family: 'Hahmlet', serif;
+      font-size: clamp(20px, 2.6vw, 27px);
+      font-weight: 500;
+      line-height: 1.42;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      margin-bottom: 10px;
+    }
+    .column-feature p {
+      font-size: 14.5px;
+      color: var(--ink-sub);
+      line-height: 1.85;
+      word-break: keep-all;
+    }
+    .column-feature-more {
+      display: inline-block;
+      margin-top: 20px;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--ink);
+    }
+    .column-actions { margin-top: 30px; }
+
     /* 8. 오시는 길 & 푸터 */
     .visit-split {
       display: grid;
@@ -571,7 +650,7 @@
     footer {
       background: var(--dark);
       color: rgba(255,255,255,0.68);
-      padding: 48px 24px;
+      padding: 48px 24px calc(48px + 78px + env(safe-area-inset-bottom));
       font-size: 12px;
       line-height: 1.9;
     }
@@ -624,6 +703,57 @@
       cursor: pointer;
     }
 
+    /* ── 10. 하단 고정 문의 바 (모바일: 풀폭 2분할) ── */
+    .sticky-cta {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 60;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+      background: rgba(250, 247, 242, 0.96);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-top: 1px solid var(--line);
+      box-shadow: 0 -14px 32px -26px rgba(26, 24, 22, 0.6);
+    }
+    .sticky-cta a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      height: 48px;
+      font-size: 12.5px;
+      letter-spacing: 0.03em;
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+    .sticky-cta .num { font-size: 10.5px; letter-spacing: 0.02em; opacity: 0.66; }
+    .sticky-cta .is-place {
+      border: 1px solid rgba(94, 115, 89, 0.42);
+      background: rgba(94, 115, 89, 0.07);
+      color: #4E6249;
+    }
+    .sticky-cta .is-call { background: var(--ink); color: #fff; }
+
+    /* 모바일: 헤더 한 줄 유지 (칼럼 바로가기 + 체험 상담) */
+    @media (max-width: 767px) {
+      .nav-column { display: inline-block; }
+      .nav-inner { padding: 13px 16px; gap: 10px; }
+      .brand { gap: 8px; }
+      .brand-en { font-size: 16px; letter-spacing: 0.1em; }
+      .brand-ko { font-size: 10px; }
+      .nav-end { gap: 7px; }
+      .nav-cta { font-size: 11.5px; letter-spacing: 0.06em; padding: 6px 11px; }
+    }
+    @media (max-width: 359px) {
+      .brand-ko { display: none; }
+    }
+
     @media (min-width: 768px) {
       .nav-links { display: flex; }
       .wrap { padding: 112px 32px; }
@@ -641,6 +771,41 @@
       .program-grid { grid-template-columns: repeat(3, 1fr); gap: 28px; }
       .gallery-grid { gap: 16px; }
       .visit-split { grid-template-columns: 1fr 1fr; gap: 56px; }
+
+      /* ── 칼럼 섹션: 썸네일 + 본문 2단 ── */
+      .column-feature {
+        grid-template-columns: 320px minmax(0, 1fr);
+        gap: 44px;
+        margin-top: 48px;
+        padding-top: 44px;
+      }
+
+      /* ── 하단 고정 바: 중앙 컴팩트 필 ── */
+      .sticky-cta {
+        left: 50%;
+        right: auto;
+        bottom: 26px;
+        transform: translateX(-50%);
+        width: auto;
+        grid-template-columns: auto auto;
+        gap: 0;
+        padding: 0;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        overflow: hidden;
+        background: rgba(255, 255, 255, 0.95);
+        box-shadow: 0 20px 44px -20px rgba(26, 24, 22, 0.45);
+      }
+      .sticky-cta a {
+        flex-direction: row;
+        gap: 8px;
+        height: 46px;
+        padding: 0 24px;
+        border: 0;
+      }
+      .sticky-cta .is-place { background: transparent; color: #4E6249; }
+      .sticky-cta .is-call { background: var(--ink); border-radius: 0 999px 999px 0; }
+      footer { padding-bottom: calc(48px + 86px); }
 
       /* ── PC·태블릿(768px~): 세로 영상이 잘리지 않는 에디토리얼 히어로 ── */
       .hero {
@@ -770,7 +935,10 @@
         <a href="#gallery">STUDIO</a>
         <a href="#visit">LOCATION</a>
       </nav>
-      <a href="tel:010-2661-8740" class="nav-cta">체험 상담</a>
+      <div class="nav-end">
+        <a href="columns/" class="nav-column">칼럼</a>
+        <a href="tel:010-2661-8740" class="nav-cta">체험 상담</a>
+      </div>
     </div>
   </header>
 
@@ -970,7 +1138,32 @@
       </section>
     </div>
 
-    <!-- 9. 오시는 길 -->
+    <!-- 9. 스튜디오 칼럼 -->
+    <section class="wrap" id="column">
+      <div class="eyebrow">STUDIO COLUMN</div>
+      <h2 class="heading">몸에 대해, 조금 더 정확하게</h2>
+      <p class="lead">임신과 출산, 체형과 움직임에 대해 순천 조례동 트리마제 영바이필라테스가 직접 정리한 글을 모았습니다. 수업 전에 궁금했던 것들을 천천히 읽어 보세요.</p>
+      <a href="columns/prenatal-postnatal-start/" class="column-feature">
+        <figure class="column-feature-figure">
+          <img src="assets/columns/01/01-thumb.jpg" width="1080" height="1080" alt="순천 조례동 산전·산후 필라테스 칼럼 1호 표지 — 영바이필라테스 스튜디오 기구" loading="lazy" />
+        </figure>
+        <div class="column-feature-body">
+          <div class="column-feature-meta">
+            <span>Vol. 01</span>
+            <span>Prenatal &amp; Postnatal</span>
+            <span>2026.12.15</span>
+          </div>
+          <h3>순천 조례동 산전 산후 필라테스, 어떻게 시작할까요?</h3>
+          <p>배가 불러오고 아기를 안는 시간이 길어질수록 자세와 호흡은 조금씩 달라집니다. 무리 없이 시작하는 순서, 수업 전에 확인하는 세 가지, 그리고 최대 3:1 소그룹으로 이어가는 방법을 정리했습니다.</p>
+          <span class="column-feature-more">칼럼 읽기 →</span>
+        </div>
+      </a>
+      <div class="column-actions">
+        <a href="columns/" class="btn-outline">전체 칼럼 보기</a>
+      </div>
+    </section>
+
+    <!-- 10. 오시는 길 -->
     <section class="wrap" id="visit">
       <div class="visit-split">
         <img class="visit-img" src="assets/exterior-side.jpg" alt="순천 조례동 트리마제 1단지 상가에 있는 영바이필라테스 외관" />
@@ -1005,6 +1198,16 @@
       </div>
     </div>
   </footer>
+
+  <nav class="sticky-cta" aria-label="빠른 상담">
+    <a href="https://map.naver.com/p/entry/place/2024180884" target="_blank" rel="noopener noreferrer" class="is-place">
+      <span>네이버 플레이스</span>
+    </a>
+    <a href="tel:010-2661-8740" class="is-call">
+      <span>전화 문의</span>
+      <span class="num">010-2661-8740</span>
+    </a>
+  </nav>
 
   <div class="lightbox" id="lightbox" onclick="closeLightbox()">
     <button class="lightbox-close" type="button" aria-label="닫기">×</button>
