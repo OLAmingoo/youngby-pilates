@@ -631,6 +631,28 @@
       .nav-links { gap: 15px; font-size: 11px; letter-spacing: 0.06em; }
       .nav-cta { padding: 7px 12px; }
     }
+
+    /* ── PC(768px~) 전화 버튼 → 네이버 플레이스 예약 버튼 교체 ──
+       · 모바일(≤767px): tel: 버튼(.tel-only-mobile) 표시 / 예약 버튼(.place-only-pc) 숨김
+       · PC(≥768px): tel: 버튼 숨김 / 예약 버튼(.place-only-pc) 표시
+       · 칼럼 16호 이후 새 글도 같은 규칙: 전화 버튼에 tel-only-mobile, 예약 버튼에 place-only-pc */
+    @media (max-width: 767.98px) {
+      .place-only-pc { display: none !important; }
+    }
+    @media (min-width: 768px) {
+      .tel-only-mobile { display: none !important; }
+      /* 하단 고정 바(PC): 같은 네이버 플레이스 링크가 두 개가 되지 않게 예약 버튼 하나만 단일 필로 */
+      .sticky-cta .is-place { display: none; }
+      .sticky-cta .is-call { border-radius: 999px; }
+      /* 일반 전화번호 글자 링크(클래스 없는 a[href^="tel:"])는 PC에서 읽기 전용: 클릭해도 전화 앱 팝업이 뜨지 않음 */
+      a[href^="tel:"]:not(.nav-cta):not(.btn-dark):not(.btn-solid-white):not(.is-call) {
+        pointer-events: none;
+        cursor: text;
+        text-decoration: none;
+        color: inherit;
+        border-bottom: 0;
+      }
+    }
   </style>
 </head>
 <body>
@@ -649,7 +671,8 @@
       </nav>
       <div class="nav-end">
         <a href="../" class="nav-column">칼럼</a>
-        <a href="tel:010-2661-8740" class="nav-cta">체험 상담</a>
+        <a href="tel:010-2661-8740" class="nav-cta tel-only-mobile">체험 상담</a>
+        <a href="https://map.naver.com/p/entry/place/2024180884" target="_blank" rel="noopener" class="nav-cta place-only-pc">네이버 플레이스 예약</a>
       </div>
     </div>
   </header>
@@ -847,7 +870,8 @@
             <li><span>예약</span><span>네이버 톡톡 · 네이버 플레이스 · 전화 · 문자</span></li>
           </ul>
           <div class="cta-actions">
-            <a href="tel:010-2661-8740" class="btn-solid-white">1분 전화 상담 · 체험 자리 확인</a>
+            <a href="tel:010-2661-8740" class="btn-solid-white tel-only-mobile">1분 전화 상담 · 체험 자리 확인</a>
+            <a href="https://map.naver.com/p/entry/place/2024180884" target="_blank" rel="noopener" class="btn-solid-white place-only-pc">네이버 플레이스 예약</a>
             <a href="https://map.naver.com/p/entry/place/2024180884" target="_blank" rel="noopener noreferrer" class="btn-line-white">무료 체험 혜택 보기</a>
             <a href="../../" class="btn-line-white">홈페이지로 이동</a>
           </div>
@@ -903,9 +927,12 @@
         <span>무료 체험 혜택 보기</span>
         <span class="sub">네이버 플레이스</span>
       </a>
-      <a href="tel:010-2661-8740" class="is-call">
+      <a href="tel:010-2661-8740" class="is-call tel-only-mobile">
         <span>1분 전화 상담</span>
         <span class="sub">010-2661-8740</span>
+      </a>
+      <a href="https://map.naver.com/p/entry/place/2024180884" target="_blank" rel="noopener" class="is-call place-only-pc">
+        <span>네이버 플레이스 예약</span>
       </a>
     </div>
   </nav>
