@@ -2,4 +2,34 @@ User-agent: *
 Allow: /
 Disallow: /todo/
 
+# AI 검색·인용 크롤러 허용 (차단 규칙 없음)
+User-agent: GPTBot
+Allow: /
+Disallow: /todo/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /todo/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /todo/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /todo/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /todo/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /todo/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /todo/
+
+# AI 크롤러용 사이트 안내: https://youngbypilates.com/llms.txt
 Sitemap: https://youngbypilates.com/sitemap.xml

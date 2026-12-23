@@ -33,7 +33,8 @@
   "@graph": [
     {
       "@type": [
-        "HealthAndBeautyBusiness",
+        "HealthClub",
+        "ExerciseGym",
         "SportsActivityLocation"
       ],
       "@id": "https://youngbypilates.com/#studio",
@@ -57,30 +58,40 @@
           "@type": "Person",
           "name": "한채은",
           "jobTitle": "부원장",
-          "worksFor": { "@id": "https://youngbypilates.com/#studio" }
+          "worksFor": {
+            "@id": "https://youngbypilates.com/#studio"
+          }
         },
         {
           "@type": "Person",
           "name": "박민영",
           "jobTitle": "부원장",
-          "worksFor": { "@id": "https://youngbypilates.com/#studio" }
+          "worksFor": {
+            "@id": "https://youngbypilates.com/#studio"
+          }
         },
         {
           "@type": "Person",
           "name": "정희수",
           "jobTitle": "강사",
-          "worksFor": { "@id": "https://youngbypilates.com/#studio" }
+          "worksFor": {
+            "@id": "https://youngbypilates.com/#studio"
+          }
         },
         {
           "@type": "Person",
           "name": "김재경",
           "jobTitle": "강사",
-          "worksFor": { "@id": "https://youngbypilates.com/#studio" }
+          "worksFor": {
+            "@id": "https://youngbypilates.com/#studio"
+          }
         }
       ],
       "sameAs": [
         "https://blog.naver.com/youngbypilates",
-        "https://map.naver.com/p/entry/place/2024180884"
+        "https://map.naver.com/p/entry/place/2024180884",
+        "https://www.instagram.com/youngby_pilates/",
+        "https://www.youtube.com/@%EC%98%81%EB%B0%94%EC%9D%B4%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4"
       ],
       "serviceType": [
         "순천 기구 필라테스",
@@ -123,7 +134,83 @@
       "openingHours": [
         "Mo-Fr 07:00-22:00",
         "Sa 09:00-15:00"
-      ]
+      ],
+      "hasMap": "https://map.naver.com/p/entry/place/2024180884",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 34.9695324,
+        "longitude": 127.5337751
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "07:00",
+          "closes": "22:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "15:00"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "영바이필라테스 수업 프로그램",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "3:1 소그룹 기구 필라테스 (그룹실 기구 2종: 리포머·콤보 체어, 한 타임 최대 3명, 50분)"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "1:1 개인 기구 필라테스 (개인실 기구 5종: 캐딜락·래더배럴·체어·리포머 등 정품 인투필라테스, 50분)"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "2:1 듀엣 필라테스 (2인, 50분)"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "산전·산후·임산부 필라테스"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "모티피지오 3D 체형분석"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "첫 방문 1회 무료 체험 (3:1 그룹·산전·산후)"
+            }
+          }
+        ]
+      }
     },
     {
       "@type": "WebPage",
@@ -158,6 +245,79 @@
       }
     },
     {
+      "@type": "FAQPage",
+      "@id": "https://youngbypilates.com/#faq",
+      "isPartOf": {
+        "@id": "https://youngbypilates.com/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "필라테스가 처음이고 몸이 뻣뻣한데 괜찮을까요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 처음 시작하시는 분이 대부분입니다. 첫 시간에 모티피지오 3D 체형분석과 기본 호흡부터 차근차근 맞춰 드리기 때문에 유연하지 않으셔도 부담 없이 따라오실 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1:1 개인과 3:1 소그룹 중 어떤 것을 선택해야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "허리·목 통증이 있거나 산전·산후 회복 중이라면 1:1을 권해 드리고, 전반적인 체형 관리와 꾸준한 운동 습관이 목표라면 3:1 소그룹도 좋습니다. 상담 때 함께 정해 드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "주차와 위치는 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "순천시 왕조로 55, 트리마제 순천 1단지 129동 B3층 136호(조례동)에 위치해 있으며, 실제 출입구는 왕조로 대로변 지상 1층 통창 상가입니다. 계단 없이 바로 들어오실 수 있고, 트리마제 1단지 주차장 입구 오른쪽 상가전용 주차장을 무료로 이용하실 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "체험만 받아 보고 결정해도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 그렇습니다. 1회 무료 체험 후 등록을 재촉하지 않으며, 체형분석 결과와 수업 방향만 듣고 가셔도 괜찮습니다. 다만 3:1 소그룹은 한 타임 최대 3명이라 원하시는 시간대는 미리 잡아 두시는 편이 좋습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "운영 시간과 예약 방법이 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "평일은 07:00~22:00, 토요일은 09:00~15:00에 운영하며 일요일과 공휴일은 휴무입니다. 예약은 네이버 플레이스 예약, 전화(010-2661-8740), 문자, 네이버 톡톡으로 받고 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3:1 그룹과 1:1 개인은 기구 구성이 어떻게 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "3:1 그룹실은 기구 2종(리포머·콤보 체어)으로 한 타임 최대 3명이 함께 움직이고, 1:1 개인실은 기구 5종(캐딜락·래더배럴·체어·리포머 등 정품 인투필라테스)으로 개인 컨디션에 맞춰 세팅합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "산전·산후나 임신 중에도 수업을 들을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 산전·산후·임산부 필라테스를 3:1 소그룹과 1:1 개인 레슨으로 진행하며, 임신 주수와 출산 후 회복 상태에 맞춰 난이도를 조절합니다. 급성 통증이나 수술 이력이 있거나 임신·출산 후 컨디션이 걱정된다면 운동 전 담당 의료진(산부인과)의 소견을 먼저 확인해 주세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "첫 방문 무료 체험은 어떤 수업으로 진행되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "첫 방문 1회 무료 체험은 3:1 그룹 레슨(산전·산후 포함) 기준으로 안내합니다. 1:1 개인 레슨 체험은 별도 비용으로 진행되며, 비용과 가능한 시간은 네이버 플레이스 예약이나 전화로 확인하실 수 있습니다. 체험 후 등록을 강요하지 않습니다."
+          }
+        }
+      ]
+    },
+    {
       "@type": "Organization",
       "@id": "https://youngbypilates.com/#organization",
       "name": "영바이필라테스",
@@ -177,7 +337,9 @@
       },
       "sameAs": [
         "https://blog.naver.com/youngbypilates",
-        "https://map.naver.com/p/entry/place/2024180884"
+        "https://map.naver.com/p/entry/place/2024180884",
+        "https://www.instagram.com/youngby_pilates/",
+        "https://www.youtube.com/@%EC%98%81%EB%B0%94%EC%9D%B4%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4"
       ]
     },
     {
@@ -1313,6 +1475,54 @@
         border-bottom: 0;
       }
     }
+
+    /* ── 7.5 스튜디오 기본 정보 (GEO · AEO 요약 표) ── */
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 36px;
+      border-top: 1px solid var(--ink);
+      font-size: 14px;
+    }
+    .info-table caption {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+    .info-table th,
+    .info-table td {
+      text-align: left;
+      vertical-align: top;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      line-height: 1.75;
+    }
+    .info-table th {
+      width: 112px;
+      padding-right: 20px;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      white-space: nowrap;
+    }
+    .info-table td { color: var(--ink-sub); word-break: keep-all; }
+    .info-table td strong { color: var(--ink); font-weight: 600; }
+    .info-table .info-sub { display: inline-block; margin-top: 4px; font-size: 13px; color: var(--ink-sub); }
+    @media (max-width: 640px) {
+      .info-table,
+      .info-table tbody,
+      .info-table tr,
+      .info-table th,
+      .info-table td { display: block; width: 100%; }
+      .info-table tr { padding: 14px 0; border-bottom: 1px solid var(--line); }
+      .info-table th,
+      .info-table td { padding: 0; border: 0; }
+      .info-table th { margin-bottom: 4px; }
+    }
   </style>
 </head>
 <body>
@@ -1584,6 +1794,54 @@
       </div>
     </section>
 
+    <!-- 7.5 스튜디오 기본 정보 (GEO · AEO) -->
+    <section class="wrap" id="studio-info">
+      <div class="eyebrow">STUDIO INFORMATION</div>
+      <h2 class="heading">영바이필라테스 기본 정보</h2>
+      <p class="lead">주소·운영시간·수업 구성을 한곳에 정리했습니다. AI 검색과 지도에서도 같은 내용으로 안내합니다.</p>
+      <table class="info-table">
+        <caption>영바이필라테스 스튜디오 기본 정보 및 운영 시간표</caption>
+        <tbody>
+          <tr>
+            <th scope="row">상호명</th>
+            <td><strong>영바이필라테스</strong> (YOUNGBY PILATES) · 대표 강지영</td>
+          </tr>
+          <tr>
+            <th scope="row">주소</th>
+            <td>전남 순천시 왕조로 55, 트리마제순천1단지 129동 B3층 136호 (조례동)<br /><span class="info-sub">건축물대장 주소 기준이며, 실제 출입구는 왕조로 대로변 <strong>지상 1층 통창 상가</strong>입니다. 계단 없이 바로 들어오시고, 출입문 위 ‘young by pilates’ 간판을 따라오시면 됩니다.</span></td>
+          </tr>
+          <tr>
+            <th scope="row">운영시간</th>
+            <td>월~금 07:00–22:00 · 토 09:00–15:00 · 일요일 및 공휴일 휴무</td>
+          </tr>
+          <tr>
+            <th scope="row">수업 구성</th>
+            <td><strong>3:1 소그룹</strong> — 그룹실 기구 2종(리포머·콤보 체어), 한 타임 최대 3명, 50분<br /><strong>1:1 개인</strong> — 개인실 기구 5종(캐딜락·래더배럴·체어·리포머 등 정품 인투필라테스), 50분<br /><strong>2:1 듀엣</strong> — 가족·지인과 함께하는 2인 레슨, 50분</td>
+          </tr>
+          <tr>
+            <th scope="row">체형분석</th>
+            <td>모티피지오 3D 체형분석</td>
+          </tr>
+          <tr>
+            <th scope="row">첫 방문</th>
+            <td>1회 무료 체험 (3:1 그룹·산전·산후 기준) · 등록 강요 없음</td>
+          </tr>
+          <tr>
+            <th scope="row">전화</th>
+            <td><a href="tel:010-2661-8740">010-2661-8740</a></td>
+          </tr>
+          <tr>
+            <th scope="row">예약</th>
+            <td>네이버 플레이스 예약 · 전화 · 문자 · 네이버 톡톡</td>
+          </tr>
+          <tr>
+            <th scope="row">주차</th>
+            <td>무료 주차 — 트리마제 1단지 주차장 입구 오른쪽 상가전용 주차장</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
     <!-- 8. FAQ -->
     <div class="band-soft">
       <section class="wrap">
@@ -1600,11 +1858,27 @@
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button">주차와 위치는 어떻게 되나요? <span>+</span></button>
-            <div class="faq-a">순천시 왕조로 55, 트리마제 순천 1단지 129동 B3층 136호(단지 내 상가)에 위치해 있으며, 단지 내 주차장을 편리하게 이용하실 수 있습니다.</div>
+            <div class="faq-a">순천시 왕조로 55, 트리마제 순천 1단지 129동 B3층 136호(조례동)에 위치해 있으며, 실제 출입구는 왕조로 대로변 지상 1층 통창 상가입니다. 계단 없이 바로 들어오실 수 있고, 트리마제 1단지 주차장 입구 오른쪽 상가전용 주차장을 무료로 이용하실 수 있습니다.</div>
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button">체험만 받아 보고 결정해도 되나요? <span>+</span></button>
             <div class="faq-a">네, 그렇습니다. 1회 무료 체험 후 등록을 재촉하지 않으며, 체형분석 결과와 수업 방향만 듣고 가셔도 괜찮습니다. 다만 3:1 소그룹은 한 타임 최대 3명이라 원하시는 시간대는 미리 잡아 두시는 편이 좋습니다.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">운영 시간과 예약 방법이 어떻게 되나요? <span>+</span></button>
+            <div class="faq-a">평일은 07:00~22:00, 토요일은 09:00~15:00에 운영하며 일요일과 공휴일은 휴무입니다. 예약은 네이버 플레이스 예약, 전화(010-2661-8740), 문자, 네이버 톡톡으로 받고 있습니다.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">3:1 그룹과 1:1 개인은 기구 구성이 어떻게 다른가요? <span>+</span></button>
+            <div class="faq-a">3:1 그룹실은 기구 2종(리포머·콤보 체어)으로 한 타임 최대 3명이 함께 움직이고, 1:1 개인실은 기구 5종(캐딜락·래더배럴·체어·리포머 등 정품 인투필라테스)으로 개인 컨디션에 맞춰 세팅합니다.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">산전·산후나 임신 중에도 수업을 들을 수 있나요? <span>+</span></button>
+            <div class="faq-a">네. 산전·산후·임산부 필라테스를 3:1 소그룹과 1:1 개인 레슨으로 진행하며, 임신 주수와 출산 후 회복 상태에 맞춰 난이도를 조절합니다. 급성 통증이나 수술 이력이 있거나 임신·출산 후 컨디션이 걱정된다면 운동 전 담당 의료진(산부인과)의 소견을 먼저 확인해 주세요.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">첫 방문 무료 체험은 어떤 수업으로 진행되나요? <span>+</span></button>
+            <div class="faq-a">첫 방문 1회 무료 체험은 3:1 그룹 레슨(산전·산후 포함) 기준으로 안내합니다. 1:1 개인 레슨 체험은 별도 비용으로 진행되며, 비용과 가능한 시간은 네이버 플레이스 예약이나 전화로 확인하실 수 있습니다. 체험 후 등록을 강요하지 않습니다.</div>
           </div>
         </div>
       </section>
@@ -1679,6 +1953,8 @@
         <a href="columns/">스튜디오 칼럼</a>
         <a href="https://blog.naver.com/youngbypilates" target="_blank" rel="noopener">네이버 블로그</a>
         <a href="https://map.naver.com/p/entry/place/2024180884" target="_blank" rel="noopener">네이버 플레이스</a>
+        <a href="https://www.instagram.com/youngby_pilates/" target="_blank" rel="noopener">인스타그램</a>
+        <a href="https://www.youtube.com/@영바이필라테스" target="_blank" rel="noopener">유튜브</a>
       </div>
     </div>
   </footer>
