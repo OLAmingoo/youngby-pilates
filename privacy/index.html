@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>사이트 이용 통계(GA4·Meta 픽셀) 안내 · 개인정보 처리방침 | 영바이필라테스</title>
+  <meta name="description" content="영바이필라테스 홈페이지에서 사용하는 사이트 이용 통계 도구(Google Analytics 4·Meta 픽셀)의 자동 수집 항목, 이용 목적, 수집 도구, 수집 거부(쿠키 차단·옵트아웃) 방법을 안내합니다." />
+  <link rel="canonical" href="https://youngbypilates.com/privacy/" />
+  <meta name="robots" content="index,follow" />
+  <meta name="author" content="강지영 원장 | 영바이필라테스" />
+  <meta name="publisher" content="영바이필라테스 (YOUNGBY PILATES)" />
+  <meta name="theme-color" content="#FAF7F2" />
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --bg-soft: #F7F5F0;
+      --ink: #1A1816;
+      --ink-sub: #6E685F;
+      --line: #E6E1D8;
+      --gold: #9A7B56;
+      --dark: #1A1816;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .top {
+      border-bottom: 1px solid var(--line);
+      background: #fff;
+    }
+    .top-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-family: 'Bodoni Moda', serif;
+      font-size: 15px;
+      letter-spacing: 0.18em;
+      font-weight: 600;
+    }
+    .back {
+      font-size: 12.5px;
+      letter-spacing: 0.04em;
+      color: var(--ink-sub);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 2px;
+    }
+    .back:hover { color: var(--ink); border-color: var(--ink); }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 44px 24px 72px;
+    }
+    .eyebrow {
+      font-family: 'Bodoni Moda', serif;
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: 'Hahmlet', 'Pretendard', serif;
+      font-size: clamp(24px, 4vw, 32px);
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+      margin-bottom: 14px;
+    }
+    .lead {
+      font-size: 14.5px;
+      color: var(--ink-sub);
+      margin-bottom: 34px;
+    }
+    section {
+      border-top: 1px solid var(--line);
+      padding: 26px 0;
+    }
+    h2 {
+      font-family: 'Hahmlet', 'Pretendard', serif;
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    p, li { font-size: 14px; color: #33302B; }
+    ul { list-style: none; }
+    li {
+      position: relative;
+      padding-left: 14px;
+      margin-bottom: 6px;
+    }
+    li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 11px;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+    li strong { font-weight: 600; color: var(--ink); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 6px 0 10px;
+      font-size: 13.5px;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      width: 116px;
+      background: var(--bg-soft);
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .note {
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 13px;
+      color: var(--ink-sub);
+      margin-top: 12px;
+    }
+    .link-line { word-break: break-all; }
+    .link-line a {
+      color: var(--gold);
+      border-bottom: 1px solid rgba(154, 123, 86, 0.4);
+      padding-bottom: 1px;
+    }
+    footer {
+      background: var(--dark);
+      color: rgba(255,255,255,0.68);
+      padding: 44px 24px calc(44px + env(safe-area-inset-bottom));
+      font-size: 12px;
+      line-height: 1.9;
+    }
+    .footer-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .footer-brand {
+      font-family: 'Bodoni Moda', serif;
+      font-size: 16px;
+      letter-spacing: 0.18em;
+      color: #fff;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin: 4px 0 0;
+      font-size: 11.5px;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.86);
+    }
+    .footer-links a { border-bottom: 1px solid rgba(255, 255, 255, 0.22); padding-bottom: 2px; }
+    .footer-links a:hover { color: #fff; border-color: #fff; }
+    .footer-legal {
+      font-size: 11px;
+      line-height: 1.7;
+      opacity: .62;
+      margin-top: 4px;
+    }
+    .footer-legal a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    @media (max-width: 480px) {
+      th { width: 96px; }
+      main { padding-top: 32px; }
+    }
+  </style>
+  <!-- Google tag (gtag.js) — GA4 영바이필라테스 / 측정 ID G-F8N5L9X8T6 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F8N5L9X8T6"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F8N5L9X8T6');
+  </script>
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1733314415043492');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=1733314415043492&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+  <script src="/assets/tracking.js" defer></script>
+</head>
+<body>
+  <div class="top">
+    <div class="top-inner">
+      <a href="/" class="brand" aria-label="영바이필라테스 홈">YOUNGBY PILATES</a>
+      <a href="/" class="back">← 홈으로</a>
+    </div>
+  </div>
+
+  <main>
+    <div class="eyebrow">PRIVACY &amp; COOKIES</div>
+    <h1>사이트 이용 통계(GA4·Meta 픽셀) 안내</h1>
+    <p class="lead">영바이필라테스 홈페이지(youngbypilates.com)는 방문 현황과 예약 전환을 분석하기 위해 Google Analytics 4와 Meta 픽셀을 사용합니다. 아래에서 자동으로 수집되는 항목, 이용 목적, 수집 도구, 그리고 수집을 거부하는 방법을 안내해 드립니다.</p>
+
+    <section>
+      <h2>1. 자동으로 수집되는 정보</h2>
+      <table>
+        <tbody>
+          <tr>
+            <th scope="row">방문 기록</th>
+            <td>방문한 페이지 경로, 유입 경로(광고·검색·SNS 등 UTM 파라미터), 접속 기기·브라우저·운영체제 정보, 대략적인 접속 지역, 방문 시각</td>
+          </tr>
+          <tr>
+            <th scope="row">클릭 기록</th>
+            <td>예약(네이버 예약·네이버 플레이스), 전화 상담, 카카오톡 상담, ‘스튜디오 둘러보기’ 버튼의 클릭 여부와 클릭한 위치(히어로·하단 고정 버튼·칼럼·푸터 등)</td>
+          </tr>
+          <tr>
+            <th scope="row">쿠키</th>
+            <td>Google Analytics 쿠키(<code>_ga</code>, <code>_ga_*</code>), Meta 픽셀 쿠키(<code>_fbp</code> 등)와 같은 쿠키·유사 기술</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="note">이름·전화번호·주민등록번호처럼 회원님을 직접 식별하는 정보는 통계 도구로 수집하지 않습니다. 예약·상담을 위해 직접 입력하신 정보는 이용하신 서비스(네이버 예약·네이버 플레이스, 전화, 카카오톡 등)의 처리 방침에 따라 처리됩니다.</div>
+    </section>
+
+    <section>
+      <h2>2. 이용 목적</h2>
+      <ul>
+        <li>채널별 방문 수, 예약·전화·카카오톡 버튼 클릭 등 <strong>예약 전환 현황 분석</strong></li>
+        <li>광고 효율 측정과 개선, 홈페이지 내용·이용 동선 개선</li>
+        <li>위 목적 외에는 이용하지 않으며, 개인을 식별하거나 다른 목적으로 판매·제공하지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. 수집 도구</h2>
+      <table>
+        <tbody>
+          <tr>
+            <th scope="row">Google Analytics 4</th>
+            <td>제공: Google LLC · 측정 ID <code>G-F8N5L9X8T6</code><br />방문 기록과 클릭 이벤트를 집계합니다.</td>
+          </tr>
+          <tr>
+            <th scope="row">Meta Pixel</th>
+            <td>제공: Meta Platforms, Inc. · 픽셀 ID <code>1733314415043492</code><br />페이지 조회와 예약·전화·카카오톡 클릭 전환을 집계합니다.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>수집된 통계 정보는 각 도구 제공사의 서버(국외)에 저장되며, 제공사의 보존 기간 정책과 영바이필라테스의 분석 속성 설정에 따라 보관된 뒤 삭제됩니다. 영바이필라테스는 개별 방문자의 기록을 별도로 저장하거나 보관하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2>4. 수집 거부 방법</h2>
+      <ul>
+        <li><strong>브라우저 쿠키 차단</strong> — Chrome: 설정 › 개인정보 보호 및 보안 › 서드파티 쿠키 차단, Safari: 설정 › 개인정보 보호 › 크로스 사이트 추적 방지. 또는 브라우저에 저장된 쿠키를 삭제하세요.</li>
+        <li><strong>Google Analytics 수집 거부</strong> — Google Analytics 옵트아웃 브라우저 부가기능 설치<br /><span class="link-line"><a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">https://tools.google.com/dlpage/gaoptout</a></span></li>
+        <li><strong>Meta 픽셀 수집 거부</strong> — 브라우저 쿠키 차단, 또는 Meta 광고 설정에서 맞춤형 광고 설정 해제<br /><span class="link-line"><a href="https://www.facebook.com/adpreferences" target="_blank" rel="noopener">https://www.facebook.com/adpreferences</a></span></li>
+      </ul>
+      <div class="note">쿠키를 차단하거나 통계 수집을 거부하셔도 홈페이지 열람, 전화 상담(010-2661-8740), 네이버 예약·네이버 플레이스 이용에는 아무런 제한이 없습니다.</div>
+    </section>
+
+    <section>
+      <h2>5. 문의처</h2>
+      <ul>
+        <li>상호: 영바이필라테스 · 대표: 강지영 · 사업자등록번호: 601-08-05823</li>
+        <li>주소: 전남 순천시 왕조로 55, 트리마제순천1단지 129동 B3층 136호 (조례동)</li>
+        <li>전화: <a href="tel:010-2661-8740">010-2661-8740</a></li>
+      </ul>
+      <p style="margin-top:12px;color:var(--ink-sub);font-size:13px;">시행일: 2027년 1월 1일</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">YOUNGBY PILATES</div>
+      <div>영바이필라테스 · 대표 강지영 · 사업자등록번호 601-08-05823</div>
+      <div>전남 순천시 왕조로 55, 트리마제순천1단지 129동 B3층 136호 · TEL 010-2661-8740</div>
+      <div class="footer-links">
+        <a href="/">홈</a>
+        <a href="/columns/">칼럼</a>
+        <a href="https://blog.naver.com/youngbypilates" target="_blank" rel="noopener">네이버 블로그</a>
+        <a href="https://map.naver.com/p/entry/place/2024180884" target="_blank" rel="noopener">네이버 플레이스</a>
+      </div>
+      <div class="footer-legal"><a href="/privacy/">사이트 이용 통계(GA4·Meta 픽셀) 안내 · 쿠키 거부</a></div>
+    </div>
+  </footer>
+</body>
+</html>
