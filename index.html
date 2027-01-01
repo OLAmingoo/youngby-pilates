@@ -542,6 +542,75 @@
       background: #fff;
       color: var(--ink);
     }
+    /* 히어로 메인 CTA 2종 (2027-01 문구·크기 개편) — 모바일 우선, 히어로 전용 클래스 */
+    .hero-actions .hero-cta {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      width: 100%;
+      text-align: center;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      line-height: 1.25;
+      transition: background 0.22s ease, color 0.22s ease, box-shadow 0.22s ease,
+        border-color 0.22s ease, transform 0.22s ease;
+    }
+    .hero-cta-primary {
+      background: #F7F3EC;
+      color: var(--ink);
+      border: 1px solid #F7F3EC;
+      padding: 14px 24px;
+      min-height: 68px;
+      box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    }
+    .hero-cta-primary .hero-cta-main {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+    .hero-cta-primary .hero-cta-point {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #4E6249;
+      white-space: nowrap;
+    }
+    .hero-cta-arrow {
+      display: inline-block;
+      font-weight: 500;
+      transition: transform 0.22s ease;
+    }
+    .hero-cta-primary:hover {
+      background: #fff;
+      border-color: #fff;
+      color: var(--ink);
+      transform: translateY(-1px);
+      box-shadow: 0 22px 46px -14px rgba(0, 0, 0, 0.78), inset 0 1px 0 #fff;
+    }
+    .hero-cta-primary:hover .hero-cta-arrow { transform: translateX(4px); }
+    .hero-cta-secondary {
+      background: rgba(255, 255, 255, 0.16);
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      color: #fff;
+      padding: 14px 28px;
+      min-height: 56px;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      box-shadow: 0 14px 32px -18px rgba(0, 0, 0, 0.6);
+    }
+    .hero-cta-secondary:hover {
+      background: rgba(255, 255, 255, 0.3);
+      border-color: #fff;
+    }
     .scroll-line {
       position: absolute;
       bottom: 0;
@@ -1371,6 +1440,26 @@
         padding-top: 26px;
         border-top: 1px solid rgba(255, 255, 255, 0.16);
       }
+      .hero-actions .hero-cta { width: auto; }
+      .hero-actions .hero-cta-primary {
+        flex-direction: row;
+        gap: 10px;
+        padding: 18px 34px;
+        min-height: 62px;
+      }
+      .hero-cta-primary .hero-cta-main { font-size: 17.5px; }
+      .hero-cta-primary .hero-cta-point::before {
+        content: "\00B7";
+        margin-right: 6px;
+        font-weight: 700;
+        color: var(--ink);
+        opacity: 0.45;
+      }
+      .hero-cta-secondary {
+        padding: 16px 30px;
+        min-height: 58px;
+        font-size: 16.5px;
+      }
 
       /* ── PC 히어로 데코: 은은한 골드 앰비언트 + 엠블럼 워터마크 ── */
       .hero-decor {
@@ -1566,8 +1655,8 @@
         <h1>Align Your Body</h1>
         <p>한 사람의 움직임에 온전히 집중하는 시간.<br />모티피지오 3D 체형분석 기반 순천 필라테스 · 조례동 프라이빗 스튜디오</p>
         <div class="hero-actions">
-          <a href="https://map.naver.com/p/entry/place/2024180884" target="_blank" rel="noopener noreferrer" class="btn-line-white">1회 무료 체험 예약하기</a>
-          <a href="#gallery" class="btn-line-white">스튜디오 둘러보기</a>
+          <a href="https://booking.naver.com/booking/13/bizes/1498755" target="_blank" rel="noopener noreferrer" class="hero-cta hero-cta-primary"><span class="hero-cta-main">무료체험 예약하기</span><span class="hero-cta-point">지금 바로 클릭<span class="hero-cta-arrow" aria-hidden="true">→</span></span></a>
+          <a href="#gallery" class="hero-cta hero-cta-secondary">스튜디오 둘러보기</a>
         </div>
       </div>
       <div class="scroll-line">SCROLL</div>
